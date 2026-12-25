@@ -75,7 +75,7 @@ Follow these steps strictly to deploy the system.
 ### Step 1: Clone the Repository
 
 ```bash
-git clone [https://github.com/makeithappen-c/Multimodal-Clinical-RAG-Assistant-Medical-Text-Image-Retrieval-System-.git]( https://github.com/makeithappen-c/Multimodal-Clinical-RAG-Assistant-Medical-Text-Image-Retrieval-System-.git)
+git clone https://github.com/makeithappen-c/multimodal-clinical-rag-text-image.git Multimodal-Clinical-RAG
 cd Multimodal-Clinical-RAG
 ```
 
